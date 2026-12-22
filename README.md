@@ -11,7 +11,7 @@ Each test creates a fresh address with the free [QuickInbox](https://quickinbox.
 ## Quick start
 
 ```bash
-git clone https://github.com/ahmed0105275975-hue/playwright-email-testing-example
+git clone https://github.com/quickinbox/playwright-email-testing-example
 cd playwright-email-testing-example
 npm install
 npx playwright install chromium
@@ -57,8 +57,8 @@ For teams and CI, the [QuickInbox Business API](https://quickinbox.net/) gives y
 
 - Step-by-step guide: [How to test email verification in Playwright](https://quickinbox.net/blog/test-email-verification-playwright)
 - [How to test password reset emails](https://quickinbox.net/blog/test-password-reset-emails)
-- Same thing for Cypress: [cypress-email-testing-example](https://github.com/ahmed0105275975-hue/cypress-email-testing-example)
-- Node, Python and curl: [email-otp-testing-examples](https://github.com/ahmed0105275975-hue/email-otp-testing-examples)
+- Same thing for Cypress: [cypress-email-testing-example](https://github.com/quickinbox/cypress-email-testing-example)
+- Node, Python and curl: [email-otp-testing-examples](https://github.com/quickinbox/email-otp-testing-examples)
 
 ## License
 
