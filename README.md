@@ -1,6 +1,6 @@
 # Playwright email testing example
 
-Test **email verification links** and **one-time codes (OTP)** in [Playwright](https://playwright.dev) with real, disposable inboxes, without mocking your mailer.
+Test **email verification links** and **one-time codes (OTP)** in [Playwright](https://playwright.dev) with real test inboxes, without mocking your mailer.
 
 Each test creates a fresh address with the free [QuickInbox](https://quickinbox.net) API, lets your app send a real email to it, then reads the email, pulls out the link or the code, and finishes the flow.
 
